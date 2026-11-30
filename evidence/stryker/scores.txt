@@ -1,0 +1,8 @@
+Configuración común: stryker.config.json (mutate = services/cartService.js, 66 mutantes, coverageAnalysis perTest, timeoutMS 30000).
+Solo cambia STRYKER_SUITE para elegir el archivo de pruebas.
+
+Columna            Global   Cubierto  Killed  Survived  NoCoverage  Reporte
+Antes (A1)          69.70%   77.97%    46      13        7           evidence/stryker/before.json
+Suite propia        81.82%   85.71%    54       9        3           evidence/stryker/own.json
+Modelo tal cual     54.55%   73.47%    36      13       17           evidence/stryker/model-raw.json
+Modelo revisado     80.30%   89.83%    53       6        7           evidence/stryker/model-revised.json

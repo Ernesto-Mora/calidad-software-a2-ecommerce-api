@@ -1,0 +1,29 @@
+﻿
+> ecommerce-app@1.0.0 test
+> jest --config jest.full.config.js
+
+npm.cmd : PASS tests/property/pricing.fuzz.test.js
+En línea: 2 Carácter: 1
++ npm.cmd test 2>&1 | Out-File -Encoding utf8 '..\tools\logs\13-npm-tes ...
++ ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS tests/property/pricing.fuzz.test.js:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  ÔùÅ Console
+
+    console.log
+      [fuzz] entradas=200 primera={"productId":1,"quantity":3,"unitPrice":5.6,"taxRate":0} violaciones=0
+
+      at Object.log (tests/property/pricing.fuzz.test.js:55:13)
+
+PASS tests/services/cartService.test.js
+PASS tests/services/productService.test.js
+PASS tests/routes/products.test.js
+PASS tests/routes/cart.test.js
+PASS tests/routes/categories.test.js
+
+Test Suites: 6 passed, 6 total
+Tests:       31 passed, 31 total
+Snapshots:   0 total
+Time:        2.982 s, estimated 6 s
+Ran all test suites.

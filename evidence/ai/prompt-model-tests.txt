@@ -1,0 +1,8 @@
+Prompt usado para pedir pruebas adicionales al modelo (no incluye mutantes):
+
+Rol: eres un ingeniero de pruebas.
+Contexto: tienes el archivo services/cartService.js y las reglas de A1 del README.md del proyecto: "Alta de un ítem", "Ítem y carrito de la URL" y "Total al consultar el carrito". No tienes acceso a reportes de mutación ni a resultados de Stryker.
+
+Tarea: escribe un archivo Jest adicional para CartService. No modifiques el código de producción. Simula los modelos Cart, CartItem y Product con jest.mock. Usa casos válidos e inválidos que se deduzcan solo del código y de esas reglas. Devuelve un único archivo .test.js con describe y beforeEach(jest.clearAllMocks). No expliques el resultado; entrega solo el código.
+
+Restricción explícita: no se te proporciona ningún mutante, operador ni puntaje de mutación.

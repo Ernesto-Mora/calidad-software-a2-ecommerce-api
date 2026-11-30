@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "packageManager": "npm",
+  "reporters": ["html", "json", "clear-text", "progress"],
+  "testRunner": "jest",
+  "coverageAnalysis": "perTest",
+  "timeoutMS": 30000,
+  "jest": {
+    "configFile": "jest.config.js",
+    "enableFindRelatedTests": false
+  },
+  "mutate": ["services/cartService.js"]
+}
